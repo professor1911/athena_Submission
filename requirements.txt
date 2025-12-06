@@ -1,0 +1,11 @@
+streamlit
+opencv-python
+mediapipe
+openai-whisper
+SpeechRecognition
+python-Levenshtein
+openai
+numpy
+sounddevice
+scipy
+pyaudio
